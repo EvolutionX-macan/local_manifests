@@ -68,6 +68,11 @@
            remote="evox"
            revision="lineage-24.0" />
 
+  <project path="vendor/oneplus/ir"
+           name="proprietary_vendor_oneplus_ir"
+           remote="evox"
+           revision="17" />
+
   <!-- Dolby -->
   <project path="vendor/sony/dolby"
            name="proprietary_vendor_sony_dolby"
