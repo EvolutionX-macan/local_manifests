@@ -79,6 +79,12 @@
            remote="evox"
            revision="17" />
 
+  <!-- ViPER4Android -->
+  <project path="packages/apps/ViPER4AndroidFX"
+           name="android_packages_apps_ViPER4AndroidFX"
+           remote="evox"
+           revision="17" />
+
   <!-- SEPolicy -->
   <remove-project path="device/qcom/sepolicy_vndr/sm8850" />
   <project path="device/qcom/sepolicy_vndr/sm8850"
