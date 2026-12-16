@@ -85,6 +85,12 @@
            remote="evox"
            revision="17" />
 
+  <!-- PlusKey -->
+  <project path="packages/apps/PlusKey"
+           name="android_packages_apps_PlusKey"
+           remote="evox"
+           revision="17" />
+
   <!-- SEPolicy -->
   <remove-project path="device/qcom/sepolicy_vndr/sm8850" />
   <project path="device/qcom/sepolicy_vndr/sm8850"
